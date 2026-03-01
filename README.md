@@ -13,6 +13,19 @@ This lab introduces active **Chaos Engineering** and **Automated Security Auditi
 
 ---
 
+📖 Project Overview
+
+This lab serves as the Operational Excellence capstone for my infrastructure portfolio. It provides a modular "Arsenal" designed to audit, stress-test, and verify the resilience of the networks and clusters built in previous labs:
+
+    Continuous Security Auditing: Automates static analysis of Infrastructure as Code (IaC) using Trivy to identify misconfigurations before deployment.
+
+    Chaos Engineering: Injects controlled failures—such as BGP tunnel flaps and stateful pod deletions—to prove the self-healing capabilities of BGP HA and Karpenter.
+
+    Zero-Trust Validation: Executes active breach simulations to verify that private data tiers (RDS/EFS) remain unreachable from public spaces, even during infrastructure instability.
+
+    Modular Recovery Verification: Logs and monitors Recovery Time Objectives (RTO) to ensure the platform meets enterprise-grade availability standards.
+
+---
 ## 🌪️ The Chaos Engine (`scripts/chaos.py`)
 This Python utility leverages `boto3` and the `kubernetes` Python client to inject programmatic failure into the environment.
 
